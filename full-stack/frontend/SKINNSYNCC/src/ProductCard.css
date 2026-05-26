@@ -1,0 +1,110 @@
+/* ProductCard.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap');
+
+.pc-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,200,220,0.15);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  animation: pcFadeUp 0.5s ease both;
+  font-family: 'Inter', sans-serif;
+}
+
+.pc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(255,150,190,0.18);
+  border-color: rgba(255,180,210,0.4);
+}
+
+@keyframes pcFadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.pc-img-wrap {
+  height: 110px;
+  background: linear-gradient(135deg, rgba(255,182,193,0.25), rgba(221,160,221,0.2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.pc-icon {
+  font-size: 44px;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+}
+
+.pc-category {
+  position: absolute;
+  top: 10px; right: 10px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #ffd6e7;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.pc-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.pc-brand {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e991be;
+}
+
+.pc-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff0f6;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.pc-desc {
+  font-size: 12px;
+  color: rgba(255,220,235,0.65);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.pc-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.pc-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ff9ec4;
+}
+
+.pc-stars {
+  font-size: 11px;
+  color: #fbbf24;
+  letter-spacing: 1px;
+}
+
+.pc-rating {
+  font-size: 11px;
+  color: rgba(255,220,235,0.6);
+  margin-left: auto;
+}
